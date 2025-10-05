@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Jurusan Data Science - Kampus B</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <style>
+    body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; }
+    .hero {
+      position: relative;
+      background: linear-gradient(rgba(0,0,0,0.65), rgba(0,0,0,0.65)), 
+                  url('https://assets-a1.kompasiana.com/items/album/2024/05/26/kerjakelompok-665297b3ed64154e17613542.jpg') no-repeat center center/cover;
+      color: white;
+      padding: 120px 20px;
+      text-align: center;
+    }
+    .hero-logo {
+  position: absolute;
+  top: 20px;
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  object-fit: cover;
+  background: white; /* biar ada padding bersih */
+  padding: 5px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.2);
+}
+.hero-logo.left { left: 20px; }
+.hero-logo.right { right: 20px; }
+
+    .section-title { font-weight: 700; margin-bottom: 50px; }
+    .card { border: none; transition: transform 0.3s, box-shadow 0.3s; height: 100%; }
+    .card:hover { transform: translateY(-8px); box-shadow: 0 8px 20px rgba(0,0,0,0.15); }
+    .card img { height: 350px; object-fit: cover; }
+    .testimonial { font-style: italic; font-size: 0.9rem; color: #555; margin-top: 10px; }
+    .career-item {
+      background: white; border-radius: 8px; padding: 15px; margin: 10px 0;
+      box-shadow: 0 3px 10px rgba(0,0,0,0.08);
+    }
+    .promo-banner {
+      background: linear-gradient(lightblue, #0d6efd), 
+                  url('https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=1600&q=80') no-repeat center center/cover;
+      color: #212529;
+      text-align: center;
+      padding: 80px 20px;
+    }
+    .promo-banner h2 { font-weight: 700; }
+    .cta { background: #0d6efd; color: white; padding: 70px 20px; text-align: center; }
+    .cta button { font-size: 1.2rem; padding: 12px 36px; }
+  </style>
+</head>
+<body>
+
+  <!-- Hero -->
+  <section class="hero">
+    <!-- Logo SIB kiri -->
+    <img src="https://infopmb.istts.ac.id/wp-content/uploads/2021/05/Logo-SIB-1022x1024.jpeg" alt="Logo SIB" class="hero-logo left">
+    <!-- Logo ISTTS kanan -->
+    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRl2_wkcRQlpp8d45WdNdrINuYxj_yrYLvJxg&s" alt="Logo ISTTS" class="hero-logo right">
+
+    <h1 class="display-4 fw-bold">Selamat datang di Sistem Informasi Bisnis</h1>
+    <p class="fs-4">Membangun masa depan dengan informasi, bisnis, dan teknologi</p>
+  </section>
+
+  <!-- Kenapa -->
+  <section class="container py-5">
+    <h2 class="section-title text-center">Kenapa Harus Jurusan SIB ISTTS ?</h2>
+    <div class="row align-items-center">
+      <div class="col-md-6 mb-4 mb-md-0">
+        <img src="https://cdn.builtin.com/cdn-cgi/image/f=auto,fit=cover,w=1200,h=635,q=80/https://builtin.com/sites/www.builtin.com/files/2024-10/data-science.jpg" 
+             alt="Fasilitas Kampus" class="img-fluid rounded shadow">
+      </div>
+      <div class="col-md-6">
+        <ul class="list-unstyled fs-5">
+          <li class="mb-3">💻 Fasilitas modern dengan lab komputer tercanggih.</li>
+          <li class="mb-3">🏆 Terakreditasi unggul & relevan dengan kebutuhan industri.</li>
+          <li class="mb-3">👨‍🏫 Dosen berkualitas dengan pengalaman riset & praktik nyata.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- Alumni -->
+  <section class="container py-5">
+    <h2 class="section-title text-center">Cerita Alumni</h2>
+    <div class="row g-4">
+      <div class="col-md-4">
+        <div class="card shadow-sm">
+          <img src="https://infobanknews.com/wp-content/uploads/2024/05/Awaldi.jpeg" class="card-img-top" alt="Alumni 1">
+          <div class="card-body">
+            <h5 class="card-title">Awaldi S.Kom.</h5>
+            <p class="card-text mb-1">Data Analyst di Bank BCA</p>
+            <small class="text-muted">IPK: 3.75</small>
+            <p class="testimonial">“Belajar di institut STTS bikin saya cepat adaptasi di dunia kerja.”</p>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="card shadow-sm">
+          <img src="https://blogunik.com/wp-content/uploads/2018/05/1.-orang-indonesia-yang-bekerja-di-google.jpg" class="card-img-top" alt="Alumni 2">
+          <div class="card-body">
+            <h5 class="card-title">Siti S.Kom.</h5>
+            <p class="card-text mb-1">Machine Learning Engineer Google</p>
+            <small class="text-muted">IPK: 3.90</small>
+            <p class="testimonial">“Kurikulumnya sesuai tren terbaru, dosennya suportif banget.”</p>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="card shadow-sm">
+          <img src="https://lh5.googleusercontent.com/f0Y4wJqC8B3ZAz9eE8c0nWxBqlM3tJZKn-GUzZdAR8BEgEOR9nI_C_99htFRZtyoMr0WbMsL1BqSinyS_6BqgSwjP9qRYjk1x2fki5yKLo0rune6UYcsS0WUwiwc5_jF3GhVRC5TGL5n6c1dYCahIwJTozXunTgsPaRaPWj7pdleGlfyJx_0P-mj9A" class="card-img-top" alt="Alumni 3">
+          <div class="card-body">
+            <h5 class="card-title">Budi S.Kom.</h5>
+            <p class="card-text mb-1">Business Intelligence di Multinasional</p>
+            <small class="text-muted">IPK: 3.82</small>
+            <p class="testimonial">“Networking & pengalaman magang di ISTTS sangat membantu karier saya.”</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Apa yang Dipelajari + Peluang Karier -->
+  <section class="bg-light py-5">
+    <div class="container">
+      <h2 class="section-title text-center">Penjurusan Data Science</h2>
+      <div class="row justify-content-center">
+        <!-- Apa yang dipelajari -->
+        <div class="col-md-5">
+          <h4>Apa yang Akan Dipelajari?</h4><br>
+          <ul class="list-unstyled fs-5">
+            <li class="mb-3">📊 Big Data Analytics</li>
+            <li class="mb-3">🤖 Machine Learning & Artificial Intelligence</li>
+            <li class="mb-3">📈 Business Intelligence & Decision Support</li>
+            <li class="mb-3">🎨 Data Visualization & Storytelling</li>
+          </ul>
+        </div>
+        <!-- Divider -->
+        <div class="col-md-1 d-flex justify-content-center">
+          <div style="border-left:2px solid #ccc; height:100%"></div>
+        </div>
+        <!-- Peluang Karier -->
+        <div class="col-md-5">
+          <h4>Peluang Karier</h4><br>
+          <div class="career-item">👨‍🔬 Data Scientist — Rp15–25jt/bln</div>
+          <div class="career-item">📊 Data Analyst — Rp7–12jt/bln</div>
+          <div class="career-item">🤖 ML Engineer — Rp18–30jt/bln</div>
+          <div class="career-item">📈 BI Analyst — Rp10–18jt/bln</div>
+          <div class="career-item">🔬 AI Researcher — Rp20jt+ /bln</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Promo Banner -->
+  <section class="promo-banner">
+    <h2>🔥 Promo Spesial Pendaftaran 2025!</h2>
+    <p class="fs-5 mb-4">Daftar sekarang & dapatkan <strong>diskon 50% biaya registrasi</strong> + kesempatan beasiswa hingga 100% atau untuk info lebih lanjut ⬇️</p>
+    <a href="#register" class="btn btn-dark btn-lg">Klik saya</a>
+  </section>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
